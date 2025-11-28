@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Student Feedback Form</h2>
+
+<form id="feedbackForm">
+
+  <label>Student Name:</label><br>
+  <input type="text" name="name" required><br><br>
+
+  <label>Email:</label><br>
+  <input type="email" name="email" required><br><br>
+
+  <label>Course:</label><br>
+  <input type="text" name="course" required><br><br>
+
+  <label>Your Feedback:</label><br>
+  <textarea name="feedback" rows="4" required></textarea><br><br>
+
+  <label>Upload File (optional):</label><br>
+  <input type="file" name="file"><br><br>
+
+  <button type="submit">Submit</button>
+</form>
+
+<p id="successMsg" style="color:green; font-weight:bold; display:none;">
+  ✔ Feedback submitted successfully!
+</p>
+
+<script>
+document.getElementById("feedbackForm").addEventListener("submit", function(e){
+  e.preventDefault(); // stop real form submit
+  document.getElementById("successMsg").style.display = "block";
+});
+</script>
+
+</body>
+</html>
